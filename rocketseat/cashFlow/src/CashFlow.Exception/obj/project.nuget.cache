@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ssju6CMztxc=",
+  "success": true,
+  "projectFilePath": "/home/vimanzanovd/dev/studies/rocketseat/cashFlow/src/CashFlow.Exception/CashFlow.Exception.csproj",
+  "expectedPackageFiles": [
+    "/home/vimanzanovd/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.11/microsoft.aspnetcore.app.ref.10.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,12 @@
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/bin/Debug/net10.0/ValueObjects.Domain.deps.json
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/bin/Debug/net10.0/ValueObjects.Domain.dll
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/bin/Debug/net10.0/ValueObjects.Domain.pdb
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ValueObjects.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ValueObjects.Domain.AssemblyInfoInputs.cache
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ValueObjects.Domain.AssemblyInfo.cs
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ValueObjects.Domain.csproj.CoreCompileInputs.cache
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ValueObjects.Domain.sourcelink.json
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ValueObjects.Domain.dll
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/refint/ValueObjects.Domain.dll
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ValueObjects.Domain.pdb
+/home/vimanzanovd/dev/studies/exercises/ValueObjectsLibrary/src/ValueObjects.Domain/obj/Debug/net10.0/ref/ValueObjects.Domain.dll

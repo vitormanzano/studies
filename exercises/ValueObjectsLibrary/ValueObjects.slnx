@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ValueObjects.Domain/ValueObjects.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ValueObjects.Tests/ValueObjects.Tests.csproj" />
+  </Folder>
+</Solution>
