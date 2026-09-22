@@ -34,6 +34,71 @@ pnpm-debug.log
 !.vscode/extensions.json
 .history/*
 
+# ==========================================
+# .NET / C# Global GitIgnore
+# ==========================================
+
+# --- Executáveis e Build Outputs ---
+**/bin/
+**/obj/
+**/out/
+**/[Bb]in/
+**/[Oo]bj/
+
+# --- Testes e Cobertura de Código ---
+**/TestResults/
+**/coverage/
+*.coverage
+*.coveragexml
+
+# --- Pacotes NuGet ---
+**/packages/
+*.nupkg
+*.snupkg
+**/[Pp]ackages/
+**/project.assets.json
+**/project.nuget.cache
+
+# --- Ficheiros de Configuração Local / Ambientes ---
+**/appsettings*.Local.json
+**/appsettings.Development.json
+**/appsettings.Secret.json
+**/secrets.json
+
+# --- User-Specific / Arquivos Pessoais de IDE ---
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# --- Visual Studio ---
+**/.vs/
+**/.idea/
+**/.vscode/
+*.cache
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- Rider / JetBrains ---
+**/.idea/
+*.sln.iml
+
+# --- Rider/Neovim/Vim Temp & Swap Files ---
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Logs e Profiling ---
+*.log
+**/logs/
+**/[Ll]ogs/
+
+# --- Publish Output ---
+**/publish/
+
 # Testing
 /coverage
 /libpeerconnection.log
