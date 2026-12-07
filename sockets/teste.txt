@@ -1,0 +1,1 @@
+Testando se o cliente recebe os dados do servidor. Leia este arquivo txt
